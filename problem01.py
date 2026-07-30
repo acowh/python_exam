@@ -2,7 +2,9 @@
 # 입력을 받기위한 input 함수는 절대 사용하지 않습니다.
 # 파이썬 내장 함수 min 함수를 사용하지 않으면 추가 점수를 얻습니다.
 def min_score(scores):
-    pass
+    scores.sort()
+    return scores[0]
+
     # 여기에 코드를 작성하여 함수를 완성합니다.
 
 
