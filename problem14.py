@@ -8,8 +8,14 @@
 
 
 def total_score(scores):
+    for score in scores:
+        if score not in scores:
+            score += score
+    return score
+        
+
     # 여기에 코드를 작성하세요.
-    pass
+    
 
 
 #####################################################
